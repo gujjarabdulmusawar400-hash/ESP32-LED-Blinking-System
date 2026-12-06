@@ -49,9 +49,9 @@ https://wokwi.com/projects/482685997189208065
 - Basic Embedded C++ programming
 
 ## Circuit Diagram
-![Circuit Diagram](circuit.png)
+![Circuit Diagram](circuit.PNG)
 
 ## Simulation Result
-![Simulation Result](simulation.png)
+![Simulation Result](simulation.PNG)
 ## Author
 Abdul Musawar
