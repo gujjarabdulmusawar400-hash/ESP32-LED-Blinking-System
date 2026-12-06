@@ -48,5 +48,10 @@ https://wokwi.com/projects/482685997189208065
 - delay()
 - Basic Embedded C++ programming
 
+## Circuit Diagram
+![Circuit Diagram](circuit.png)
+
+## Simulation Result
+![Simulation Result](simulation.png)
 ## Author
 Abdul Musawar
